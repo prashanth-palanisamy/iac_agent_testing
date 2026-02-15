@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: java-uat
+  labels:
+    app: java
+    costcenter: dvsaidevops
+  namespace: java-uat
+---
