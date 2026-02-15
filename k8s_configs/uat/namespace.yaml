@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: pythonapp-uat
+  labels:
+    app: pythonapp
+    costcenter: example_costcentre
+  namespace: pythonapp-uat
+---
