@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pythonapp
+  namespace: pythonapp-uat
+  labels:
+    app: pythonapp
+    costcenter: dvsaidevops
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: pythonapp
+  template:
+    metadata:
+      labels:
+        app: pythonapp
+    spec:
+      containers:
+      - name: pythonapp
+        image: prashanthpalanisamy/prashanthpalanisamy:v2.0.0
+        ports:
+        - containerPort: 8080
+---

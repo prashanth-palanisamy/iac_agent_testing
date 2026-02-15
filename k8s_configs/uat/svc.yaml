@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: pythonapp
+  namespace: pythonapp-uat
+  labels:
+    app: myapp
+    costcenter: example_costcentre
+spec:
+  type: ClusterIP
+  selector:
+    app: pythonapp
+  ports:
+  - name: http
+    port: 80
+    targetPort: 8000
+---
