@@ -1,0 +1,16 @@
+cidr_block = "10.0.0.0/16"
+subnet_cidr = "10.0.1.0/24"
+availability_zone = "us-west-2a"
+security_group_name = "example"
+security_group_description = "Example security group"
+tags = {
+  Name = "example"
+}
+ec2_ami = "ami-0c94855ba95c71c99"
+ec2_instance_type = "t2.micro"
+ec2_key_name = "example"
+rds_identifier = "example"
+rds_instance_class = "db.t2.micro"
+rds_engine = "postgres"
+rds_username = "example"
+rds_password = "example"
