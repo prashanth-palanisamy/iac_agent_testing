@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nodejsapp
+  namespace: nodejsapp-prod
+  labels:
+    app: nodejsapp
+    costcenter: dvsaidevops
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: nodejsapp
+  template:
+    metadata:
+      labels:
+        app: nodejsapp
+    spec:
+      containers:
+      - name: nodejsapp
+        image: prashanthpalanisamy/prashanthpalanisamy:v1.0.0
+        ports:
+        - containerPort: 8080
+---
